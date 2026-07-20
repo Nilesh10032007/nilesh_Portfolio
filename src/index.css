@@ -93,6 +93,12 @@
     height: 0;
   }
 
+  html.smooth-cursor-active,
+  html.smooth-cursor-active * {
+    cursor: none !important;
+  }
+
+
   h1,
   h2,
   h3,

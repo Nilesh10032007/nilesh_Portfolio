@@ -16,6 +16,7 @@ import TestimonialSection from './components/TestimonialSection';
 import LoadingScreen from './components/LoadingScreen';
 import { AnimatePresence } from 'framer-motion';
 import { Button } from './components/ui/button';
+import { SmoothCursor } from './components/ui/smooth-cursor';
 import { Input } from './components/ui/input';
 import { Textarea } from './components/ui/textarea';
 import {
@@ -511,6 +512,7 @@ function App() {
       <AnimatePresence>
         {isLoading && <LoadingScreen onComplete={() => setIsLoading(false)} />}
       </AnimatePresence>
+      {!isLoading && <SmoothCursor />}
       <div 
         ref={appRef} 
         id="me" 
