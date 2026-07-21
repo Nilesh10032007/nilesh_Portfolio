@@ -129,6 +129,7 @@ const projectItems = [
     description: 'A comprehensive, modern full-stack application enabling secure user registrations, reservation slots, live calendar booking, and transactional ticket verification via email OTP systems. Production grade utility.',
     stack: ['MongoDB', 'Express', 'React', 'Node.js'],
     link: 'https://github.com/Nilesh10032007',
+    liveLink: 'https://www.theeventum.com/',
     color: '#120F17',
     icon: GlobeHemisphereWest,
     media: { type: 'image', url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80' }
