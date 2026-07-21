@@ -828,7 +828,7 @@ function App() {
                       <GlobeHemisphereWest size={24} weight="regular" className="text-white" />
                     </div>
                     <div>
-                      <p className="text-white text-base">West Bengal, India</p>
+                      <p className="text-white text-base">Rajasthan, India</p>
                     </div>
                   </div>
                   
