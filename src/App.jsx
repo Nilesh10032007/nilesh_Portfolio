@@ -68,39 +68,56 @@ const socialIconMap = {
 
 const newSkillsData = [
   {
-    category: "BACKEND",
+    category: "GENAI & LLM",
     items: [
-      { name: "Node.js", icon: Hexagon, color: "#43853d" },
-      { name: "Express.js", icon: CodeBlock, color: "#ffffff" },
-      { name: "REST", icon: Cloud, color: "#007ACC" },
-      { name: "WebSocket", icon: GlobeHemisphereWest, color: "#22d3ee" }
+      { name: "LangChain", icon: Hexagon, color: "#43853d" },
+      { name: "RAG Pipelines", icon: Cloud, color: "#007ACC" },
+      { name: "Prompt Engineering", icon: CodeBlock, color: "#ffffff" },
+      { name: "FAISS", icon: Database, color: "#a855f7" },
+      { name: "LangGraph", icon: Robot, color: "#22d3ee" },
+      { name: "Multi-Agent Systems", icon: Sparkle, color: "#eab308" }
     ]
   },
   {
-    category: "DATABASE",
+    category: "AI / ML",
+    items: [
+      { name: "Hugging Face", icon: Hexagon, color: "#F59E0B" },
+      { name: "OpenAI APIs", icon: Cloud, color: "#10B981" },
+      { name: "Vector DBs", icon: Database, color: "#3B82F6" },
+      { name: "PyTorch", icon: Hexagon, color: "#EE4C2C" },
+      { name: "Reinforcement Learning", icon: Robot, color: "#88CE02" }
+    ]
+  },
+  {
+    category: "WEB DEV",
+    items: [
+      { name: "React.js", icon: CodeBlock, color: "#61DAFB" },
+      { name: "Next.js", icon: CodeBlock, color: "#ffffff" },
+      { name: "Node.js", icon: Hexagon, color: "#339933" },
+      { name: "Express.js", icon: CodeBlock, color: "#ffffff" },
+      { name: "FastAPI", icon: CodeBlock, color: "#009688" },
+      { name: "Docker", icon: Cloud, color: "#0db7ed" },
+      { name: "Vite", icon: Sparkle, color: "#646cff" },
+      { name: "Tailwind CSS", icon: CodeBlock, color: "#38b2ac" }
+    ]
+  },
+  {
+    category: "DATABASES",
     items: [
       { name: "MongoDB", icon: Folder, color: "#47A248" },
-      { name: "Redis", icon: HardDrives, color: "#DC382D" },
-      { name: "PostgreSQL", icon: Database, color: "#336791" },
-      { name: "Mongoose", icon: CodeBlock, color: "#b91c1c" }
+      { name: "Supabase", icon: HardDrives, color: "#3ECF8E" },
+      { name: "SQL", icon: Database, color: "#F29111" },
+      { name: "PostgreSQL", icon: Database, color: "#336791" }
     ]
   },
   {
-    category: "SECURITY",
+    category: "LANGUAGES",
     items: [
-      { name: "JWT", icon: Key, color: "#d63aff" },
-      { name: "Bcrypt", icon: ShieldCheck, color: "#a855f7" },
-      { name: "OAuth", icon: LockKey, color: "#ffffff" },
-      { name: "Rate Limiting", icon: Cloud, color: "#38bdf8" }
-    ]
-  },
-  {
-    category: "OTHERS",
-    items: [
-      { name: "Git", icon: GitBranch, color: "#F05032" },
-      { name: "GitHub", icon: GithubLogo, color: "#ffffff" },
-      { name: "GSAP", icon: Sparkle, color: "#88CE02" },
-      { name: "Linux", icon: HardDrives, color: "#eab308" }
+      { name: "Python", icon: CodeBlock, color: "#3776ab" },
+      { name: "JavaScript", icon: CodeBlock, color: "#f7df1e" },
+      { name: "TypeScript", icon: CodeBlock, color: "#3178c6" },
+      { name: "C++", icon: CodeBlock, color: "#00599c" },
+      { name: "SQL", icon: Database, color: "#F29111" }
     ]
   }
 ];
