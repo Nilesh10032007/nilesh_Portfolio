@@ -124,14 +124,46 @@ const newSkillsData = [
 
 const projectItems = [
   {
+    label: 'Fullstack • MERN',
+    title: 'Eventum',
+    description: 'A comprehensive, modern full-stack application enabling secure user registrations, reservation slots, live calendar booking, and transactional ticket verification via email OTP systems. Production grade utility.',
+    stack: ['MongoDB', 'Express', 'React', 'Node.js'],
+    link: 'https://github.com/Nilesh10032007',
+    color: '#120F17',
+    icon: GlobeHemisphereWest,
+    media: { type: 'image', url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80' }
+  },
+  {
+    label: 'Data Extraction • Automation',
+    title: 'CRM CSV Extractor',
+    description: 'An intelligent CSV extraction and processing tool designed to automate CRM data workflows. Efficiently handles large datasets and streamlines data ingestion pipelines.',
+    stack: ['React', 'Node.js', 'CSV Processing'],
+    link: 'https://github.com/Nilesh10032007/crm-csv-extractor',
+    liveLink: 'https://crm-csv-extractor.vercel.app/',
+    color: '#120F17',
+    icon: HardDrives,
+    media: { type: 'image', url: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80' }
+  },
+  {
     label: 'GenAI • RAG',
-    title: 'VetaAI',
+    title: 'Veda AI',
     description: 'A full-scale Generative AI medical translator that converts dense clinical health files and reports into highly readable summaries. Built with high-efficiency similarity lookups and localized grounding to eliminate hallucinations.',
     stack: ['FastAPI', 'LangChain', 'FAISS', 'React'],
     link: 'https://github.com/Nilesh10032007',
+    liveLink: 'https://veda-ai-nu-three.vercel.app',
     color: '#120F17',
     icon: Robot,
     media: { type: 'image', url: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80' }
+  },
+  {
+    label: 'Enterprise • Analytics',
+    title: 'Industry IQ',
+    description: 'An advanced enterprise analytics platform providing deep insights and monitoring for industrial operations, helping businesses track KPIs and optimize performance.',
+    stack: ['React', 'Data Analytics', 'Dashboards'],
+    link: 'https://github.com/Nilesh10032007/industryiq',
+    color: '#120F17',
+    icon: Sparkle,
+    media: { type: 'image', url: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80' }
   },
   {
     label: 'Agentic AI • RL',
@@ -142,16 +174,6 @@ const projectItems = [
     color: '#120F17',
     icon: ShieldCheck,
     media: { type: 'image', url: 'https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=800&q=80' }
-  },
-  {
-    label: 'Fullstack • MERN',
-    title: 'FindMyEvent',
-    description: 'A comprehensive, modern full-stack application enabling secure user registrations, reservation slots, live calendar booking, and transactional ticket verification via email OTP systems. Production grade utility.',
-    stack: ['MongoDB', 'Express', 'React', 'Node.js'],
-    link: 'https://github.com/Nilesh10032007',
-    color: '#120F17',
-    icon: GlobeHemisphereWest,
-    media: { type: 'image', url: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80' }
   }
 ];
 

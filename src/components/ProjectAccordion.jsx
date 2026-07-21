@@ -66,6 +66,16 @@ export default function ProjectAccordion({ items }) {
                             GITHUB
                           </a>
                         )}
+                        {item.liveLink && (
+                          <a
+                            href={item.liveLink}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="inline-flex items-center gap-2 px-6 py-2.5 bg-[#5227FF] text-white rounded-full text-sm font-semibold tracking-wide hover:bg-[#5227FF]/80 transition-colors cursor-pointer pointer-events-auto"
+                          >
+                            LIVE DEMO
+                          </a>
+                        )}
                       </div>
                     </div>
                     {item.media && (
